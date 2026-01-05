@@ -1,0 +1,30 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+     background: #0f265d;
+     color:white;
+     text-align: center;
+}
+h1{
+    margin: 20px 0 ;
+
+}
+
+.container{
+    position: relative;
+    width :640px;
+    margin:auto;
+
+}
+
+video ,canvas {
+    border-radius: 10px;
+    height:480px;
+    width:640px;
+}
+
+canvas {
+    position : absolute;
+    left:0;
+    top:0;
+}
